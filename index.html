@@ -1,9 +1,284 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Science of Imagination | Intersession 2027</title><style>
-:root{--paper:#f5efdf;--ink:#302c24;--accent:#805b31;--line:#d9cbb5;--green:#343c34}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 Georgia,serif}main,nav,footer{max-width:1100px;margin:auto;padding:24px}nav{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font:14px/1.5 system-ui}nav a{margin-right:16px}a{color:var(--accent)}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;border-block:1px solid var(--line);gap:32px;padding:48px 0}.hero figure{margin:0}.hero img{width:100%;display:block;border:1px solid var(--line)}figcaption{font-size:12px;margin-top:8px}.eyebrow{font:600 12px/1.5 system-ui;letter-spacing:2px;text-transform:uppercase;color:var(--accent)}h1{font-size:clamp(42px,6vw,76px);line-height:1.02;font-weight:400;margin:18px 0}h2{font-size:36px;line-height:1.2;font-weight:400}h3{font-size:23px;line-height:1.25;margin-top:8px}.subtitle{font-size:24px;line-height:1.3}.button{display:inline-block;background:var(--green);color:white;padding:11px 18px;text-decoration:none;font:600 14px system-ui;border-radius:3px}.facts{display:flex;gap:24px;flex-wrap:wrap;padding:18px 0;border-bottom:1px solid var(--line);font:14px system-ui}section{padding:28px 0;border-bottom:1px solid var(--line)}.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.topic{padding:20px;border:1px solid var(--line);background:#fffaf0}.feature{background:#e8dfcb;padding:24px;margin-top:20px}.material{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}.status{font:13px system-ui;color:#74695b}.material a{white-space:nowrap}footer{font-size:13px}@media(max-width:700px){.hero,.topics{grid-template-columns:1fr}.hero{padding:24px 0}.hero figure{max-width:500px}.material{align-items:flex-start}.subtitle{font-size:21px}}
-</style></head><body><nav><strong>SCIENCE OF IMAGINATION</strong><div><a href="#about">About</a><a href="#syllabus">Syllabus</a><a href="#materials">Materials</a></div></nav><main><header class="hero"><div><div class="eyebrow">Johns Hopkins University · Intersession 2027</div><h1>Science of<br><em>Imagination</em></h1><p class="subtitle">How the mind creates what does not exist</p><p>How do we imagine the impossible? Why do even our wildest ideas seem to follow certain principles?</p><a class="button" href="#about">Explore the course ↓</a></div><figure><img src="images/flammarion.jpg" alt="The Flammarion engraving: a traveler looks beyond the heavens" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Flammarion%20Woodcut%201888%20Color%201.jpg'"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Flammarion_Woodcut_1888_Color_1.jpg">Flammarion engraving</a>, 1888 · public domain</figcaption></figure></header><div class="facts"><span>January 2027</span><span>1 credit · S/U</span><span>Interdisciplinary &amp; hands-on</span></div><section id="about"><div class="eyebrow">About the course</div><h2>What makes the impossible imaginable?</h2><p>Explore the cognitive principles that shape imagination through findings in psychology and cognitive science, insights from anthropology and folklore, creative works, and the history of science.</p><div class="topics"><article class="topic"><div class="eyebrow">01 · Mind</div><h3>Imagining the impossible</h3><p>Discover the cognitive principles behind our wildest ideas.</p></article><article class="topic"><div class="eyebrow">02 · Culture</div><h3>Folklore, monsters &amp; aliens</h3><p>Explore imaginary entities across cultures and ask what makes a well-imagined alien.</p></article><article class="topic"><div class="eyebrow">03 · Science</div><h3>Thought experiments</h3><p>Examine how imagination has served as a tool for scientific reasoning.</p></article></div><div class="feature"><h3>Put your imagination to work</h3><p>Experience bringing an inanimate object to life through a special puppet show, then design your own imaginary creature or world in a creative workshop.</p></div></section><section id="syllabus"><div class="eyebrow">Course preview</div><h2>Preliminary syllabus</h2><p>The syllabus is demonstrative and subject to change.</p><div class="material"><span>Course syllabus (PDF)</span><span class="status" data-file="materials/preview-syllabus.pdf">Coming soon</span></div></section><section id="materials"><div class="eyebrow">Resources for students</div><h2>Class materials</h2><p>Lecture slides will be posted here as the course progresses. Topics are provisional.</p><div id="sessions"></div></section></main><footer>Science of Imagination · Johns Hopkins University · Intersession 2027</footer><script>
-const topics=['Introduction to imagination','Imagining impossible events','Imagination in folklore and culture','Imaginary creatures and aliens','Scientific thought experiments','Puppet show and creative workshop'];
-const sessions=document.querySelector('#sessions');topics.forEach((topic,i)=>{const row=document.createElement('div');row.className='material';const label=document.createElement('span');label.textContent=String(i+1).padStart(2,'0')+' · '+topic;const status=document.createElement('span');status.className='status';status.dataset.file='materials/class'+String(i+1).padStart(2,'0')+'.pdf';status.textContent='Coming soon';row.append(label,status);sessions.append(row)});
-// On GitHub Pages, existing PDF files automatically receive download links.
-if(location.protocol!=='file:')document.querySelectorAll('[data-file]').forEach(async el=>{try{const response=await fetch(el.dataset.file,{method:'HEAD',cache:'no-cache'});if(response.ok && (response.headers.get('content-type')||'').includes('application/pdf')){const a=document.createElement('a');a.href=el.dataset.file;a.textContent='Download PDF ↓';a.target='_blank';a.rel='noopener';el.replaceWith(a)}}catch(e){}});
-</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Science of Imagination, Johns Hopkins University Intersession 2027.">
+    <title>Science of Imagination | Intersession 2027</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- ==================================================
+         1. NAVIGATION
+         ================================================== -->
+    <nav aria-label="Main navigation">
+        <strong>SCIENCE OF IMAGINATION</strong>
+        <div>
+            <a href="#about">About</a>
+            <a href="#syllabus">Syllabus</a>
+            <a href="#materials">Schedule &amp; Materials</a>
+            <a href="#instructor">Instructor</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ==================================================
+             2. HERO BANNER — change the image or title here
+             ================================================== -->
+        <header class="hero">
+            <div>
+                <div class="eyebrow">Johns Hopkins University · Intersession 2027</div>
+                <h1>Science of<br><em>Imagination</em></h1>
+                <p class="subtitle">How the mind creates what does not exist</p>
+                <p>How do we imagine the impossible? And why do even our wildest ideas seem to obey certain principles?</p>
+                <a class="button" href="#about">Explore the course ↓</a>
+            </div>
+
+            <figure>
+                <img
+                    src="images/flammarion.jpg"
+                    alt="A traveler looks beyond the heavens in the Flammarion engraving"
+                    onerror="this.onerror=null; this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Flammarion%20Woodcut%201888%20Color%201.jpg';"
+                >
+                <figcaption>
+                    <a href="https://commons.wikimedia.org/wiki/File:Flammarion_Woodcut_1888_Color_1.jpg">Flammarion engraving</a>, 1888
+                </figcaption>
+            </figure>
+        </header>
+
+        <div class="facts">
+            <span>January 11–22, 2027</span>
+            <span>Satisfactory / Unsatisfactory</span>
+            <span>No particular background expected</span>
+        </div>
+
+        <!-- ==================================================
+             3. COURSE INTRODUCTION
+             ================================================== -->
+        <section id="about">
+            <div class="eyebrow">About the course</div>
+            <h2>What makes the impossible imaginable?</h2>
+
+            <p>
+                Imagination allows us to think about things we have never encountered,
+                events we have never witnessed, and possibilities that do not yet exist.
+                But how can the mind depart from observed reality? And why can't we imagine just anything?
+            </p>
+            <p>
+                A mermaid is an impossible combination of human and fish, yet still obeys
+                basic laws of physics and has human-like thoughts and feelings. And why does
+                conjuring a frog from nothing feel more impossible than transforming a large
+                frog into a smaller one?
+            </p>
+            <p>
+                Over two weeks, we will draw on cognitive science, developmental psychology,
+                folklore, creative works, and the history of science to investigate the origins,
+                constraints, and uses of imagination. We will read classic papers, debate theories,
+                and study products of other people's imaginations before creating our own.
+            </p>
+
+            <div class="topics">
+                <article class="topic">
+                    <div class="eyebrow">01 · Origins</div>
+                    <h3>Where do new ideas come from?</h3>
+                    <p>Explore how existing mental representations are retrieved, recombined, and transformed, and how we detect imagination in infants and non-human animals.</p>
+                </article>
+                <article class="topic">
+                    <div class="eyebrow">02 · Constraints</div>
+                    <h3>Imagining impossibilities</h3>
+                    <p>Investigate violations of physical, biological, and psychological principles, and why some events feel more impossible than others.</p>
+                </article>
+                <article class="topic">
+                    <div class="eyebrow">03 · Culture &amp; art</div>
+                    <h3>Monsters, aliens &amp; visual art</h3>
+                    <p>Discover why some imagined creatures, folktales, and creative works are more coherent, compelling, and memorable than others.</p>
+                </article>
+                <article class="topic">
+                    <div class="eyebrow">04 · Scientific discovery</div>
+                    <h3>Imagination in science</h3>
+                    <p>Explore scientific models, hypothetical entities, and thought experiments, including the historical invention of temperature.</p>
+                </article>
+            </div>
+
+            <div class="feature">
+                <h3>Put your imagination to work</h3>
+                <p>
+                    In two collaborative workshops, you will experience bringing an inanimate puppet
+                    to life with professional writer, comedian, and puppeteer Jeshua Bratman, then design
+                    an imaginary creature, tool, or world of your own. You will reflect on the cognitive
+                    processes behind your creation and consider what it reveals about reality or what
+                    testable questions it generates.
+                </p>
+            </div>
+        </section>
+
+        <!-- ==================================================
+             4. SYLLABUS AND COURSE FORMAT
+             Upload materials/preview-syllabus.pdf to activate the link.
+             ================================================== -->
+        <section id="syllabus">
+            <div class="eyebrow">Course preview</div>
+            <h2>Preliminary syllabus</h2>
+            <p>The preliminary syllabus is subject to change.</p>
+            <div class="material">
+                <span>Course syllabus (PDF)</span>
+                <span class="status" data-file="materials/preview-syllabus.pdf">Coming soon</span>
+            </div>
+            <h3>How the course works</h3>
+            <p>The first seven classes alternate between lectures and seminar-style discussions, followed by two collaborative workshops. No particular academic background is expected: bring your curiosity!</p>
+            <p>Eight daily assignments (post-lecture reflections and in-class entry tickets) and one final creative assignment support engagement rather than polished academic writing.</p>
+            <p>Grading: attendance and participation (30%), daily assignments (40%), final assignment (30%). A grade of 80% is considered satisfactory. The final written assignment is due January 23 at 11:59 PM EST.</p>
+            <p>Assignments will be submitted through Canvas. The Canvas link will be posted when available.</p>
+        </section>
+
+        <!-- ==================================================
+             5. SCHEDULE AND CLASS MATERIALS
+             Each session is written directly in HTML for easy editing.
+             Upload the matching PDF filenames to the materials folder.
+             ================================================== -->
+        <section id="materials">
+            <div class="eyebrow">Resources for students</div>
+            <h2>Class schedule &amp; materials</h2>
+            <p>Slides and handouts will be posted here as they become available. The schedule is preliminary and subject to change.</p>
+
+            <!-- Class 01 -->
+            <article class="material">
+                <div class="session-info">
+                    <div class="session-date">Jan 11 · Lecture · Opening remarks</div>
+                    <h3>What is imagination?</h3>
+                    <p>Mental representations and the generation of novel ideas.</p>
+                </div>
+                <div class="resources">
+                    <span class="status" data-file="materials/class01.pdf">Slides / handouts coming soon</span>
+                </div>
+            </article>
+
+            <!-- Class 02 -->
+            <article class="material">
+                <div class="session-info">
+                    <div class="session-date">Jan 12 · Seminar</div>
+                    <h3>How do we know another mind is imagining?</h3>
+                    <p>Evidence from human infants and a language-trained bonobo.</p>
+                </div>
+                <div class="resources">
+                    <span class="status" data-file="materials/class02.pdf">Slides / handouts coming soon</span>
+                </div>
+            </article>
+
+            <!-- Class 03 -->
+            <article class="material">
+                <div class="session-info">
+                    <div class="session-date">Jan 13 · Lecture</div>
+                    <h3>Imagining impossibilities</h3>
+                    <p>Physical, biological, and psychological violations; degrees of impossibility.</p>
+                </div>
+                <div class="resources">
+                    <span class="status" data-file="materials/class03.pdf">Slides / handouts coming soon</span>
+                </div>
+            </article>
+
+            <!-- Class 04 -->
+            <article class="material">
+                <div class="session-info">
+                    <div class="session-date">Jan 14 · Seminar</div>
+                    <h3>What happens when imagination becomes more impossible?</h3>
+                    <p>Minimally counterintuitive concepts, memory, and cultural transmission.</p>
+                </div>
+                <div class="resources">
+                    <span class="status" data-file="materials/class04.pdf">Slides / handouts coming soon</span>
+                </div>
+            </article>
+
+            <!-- Class 05 -->
+            <article class="material">
+                <div class="session-info">
+                    <div class="session-date">Jan 15 · Lecture</div>
+                    <h3>What rules does imagination obey?</h3>
+                    <p>Prior knowledge, intuitive expectations, and structured imagination.</p>
+                </div>
+                <div class="resources">
+                    <span class="status" data-file="materials/class05.pdf">Slides / handouts coming soon</span>
+                </div>
+            </article>
+
+            <p><strong>January 18:</strong> No class (MLK Day).</p>
+
+            <!-- Class 06 -->
+            <article class="material">
+                <div class="session-info">
+                    <div class="session-date">Jan 19 · Seminar · Guest speaker: Rhea Kapur</div>
+                    <h3>Case studies from imaginary monsters (and aliens) to visual art featuring New York signage!</h3>
+                    <p>Internal constraints in imaginative creations.</p>
+                </div>
+                <div class="resources">
+                    <span class="status" data-file="materials/class06.pdf">Slides / handouts coming soon</span>
+                </div>
+            </article>
+
+            <!-- Class 07 -->
+            <article class="material">
+                <div class="session-info">
+                    <div class="session-date">Jan 20 · Lecture</div>
+                    <h3>Imagination in science</h3>
+                    <p>Models, unobservable entities, thought experiments, and the invention of temperature.</p>
+                </div>
+                <div class="resources">
+                    <span class="status" data-file="materials/class07.pdf">Slides / handouts coming soon</span>
+                </div>
+            </article>
+
+            <!-- Class 08 -->
+            <article class="material">
+                <div class="session-info">
+                    <div class="session-date">Jan 21 · Workshop · Guest: Jeshua Bratman</div>
+                    <h3>Practice imagination through a hands-on puppet show</h3>
+                    <p>Bring an inanimate puppet to life as an intentional character.</p>
+                </div>
+                <div class="resources">
+                    <span class="status" data-file="materials/class08.pdf">Slides / handouts coming soon</span>
+                </div>
+            </article>
+
+            <!-- Class 09 -->
+            <article class="material">
+                <div class="session-info">
+                    <div class="session-date">Jan 22 · Workshop · Concluding remarks</div>
+                    <h3>Design an imaginary creature/object/world</h3>
+                    <p>Create, share, and refine an imagined entity using ideas from the course.</p>
+                </div>
+                <div class="resources">
+                    <span class="status" data-file="materials/class09.pdf">Slides / handouts coming soon</span>
+                </div>
+            </article>
+        </section>
+
+        <!-- ==================================================
+             6. INSTRUCTOR AND CONTACT
+             ================================================== -->
+        <section id="instructor">
+            <div class="eyebrow">Meet your instructor</div>
+            <h2>Di Liu</h2>
+            <p>PhD candidate · Psychological &amp; Brain Sciences Department</p>
+            <p>
+                Welcome to the Science of Imagination! My research in cognitive science and
+                developmental psychology examines how infants and children respond to events
+                that violate their expectations. This has inspired me to ask how we conceive
+                of impossible events in the first place, how children categorize magical events,
+                and how imagined ideas contribute to scientific discovery and cultural transmission.
+            </p>
+            <p>
+                Outside research, I am a huge fan of Harry Potter, The Lord of the Rings, The Hobbit,
+                and myths and folklore. I look forward to learning what we can imagine together!
+            </p>
+            <p><strong>Email:</strong> <a href="mailto:dliu88@jh.edu">dliu88@jh.edu</a></p>
+            <p><strong>Office hours:</strong> Tuesday / Thursday, 12–1 PM (Ames 128), or by appointment.</p>
+        </section>
+    </main>
+
+    <footer>
+        Science of Imagination · Johns Hopkins University · Intersession 2027
+    </footer>
+</body>
+</html>
