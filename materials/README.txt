@@ -1,1 +1,1 @@
-Upload preview-syllabus.pdf and class01.pdf etc. here.
+syllabus and slides will be uploaded here
