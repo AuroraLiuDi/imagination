@@ -403,22 +403,18 @@ nav a[aria-current="page"] {
     justify-content: center;
     align-items: center;
     width: 100%;
-    margin: 20px auto;
-    padding: 0;
+    margin: 16px auto;
 }
 
 .preview-video {
     display: block;
-    height: 60vh;
-    width: calc(60vh * 9 / 16);
-    max-width: 100%;
-    aspect-ratio: 9 / 16;
-    margin: 0 auto;
-    padding: 0;
+    width: min(92vw, 900px);
+    height: min(70vh, 760px);
     border: none;
-    border-radius: 0;
-    background: #ffffff;
+    margin: 0 auto;
+    background: #f5f5f5;
 }
+
 .preview-page {
     padding: 20px 24px;
     text-align: center;
