@@ -408,11 +408,31 @@ nav a[aria-current="page"] {
 
 .preview-video {
     display: block;
-    width: 100%;
-    max-width: 500px;
+    height: 60vh;
+    width: auto;
     aspect-ratio: 9 / 16;
-    height: auto;
+    max-width: 100%;
     margin: 0 auto;
     border: none;
     border-radius: 16px;
+}
+.preview-page {
+    padding: 20px 24px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.preview-heading {
+    margin-bottom: 12px;
+}
+
+.preview-video-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 12px auto;
+}
+
+.preview-details {
+    margin-top: 16px;
 }
