@@ -289,6 +289,96 @@ main > section {
     .hero .float-icon {
         animation: none;
     }
+
+
+/* ==================================================
+   COURSE PREVIEW PAGE
+   ================================================== */
+
+.preview-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 24px;
+    text-align: center;
+}
+
+
+/* Page heading */
+
+.preview-heading {
+    margin-bottom: 28px;
+}
+
+.preview-heading h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    line-height: 1.2;
+    margin: 16px 0;
+}
+
+.preview-heading p {
+    font-size: 18px;
+    color: #666666;
+}
+
+
+/* Embedded video */
+
+.preview-video-container {
+    display: flex;
+    justify-content: center;
+    margin: 28px auto;
+}
+
+.preview-video {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    aspect-ratio: 9 / 16;
+    border: none;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Course information */
+
+.preview-details {
+    margin-top: 30px;
+}
+
+.preview-details p {
+    margin: 8px 0;
+}
+
+.preview-details .button {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+
+/* Highlight the active navigation tab */
+
+nav a[aria-current="page"] {
+    color: #806397;
+    font-weight: 600;
+}
+
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+    .preview-page {
+        padding: 24px 16px;
+    }
+
+    .preview-video {
+        max-width: 300px;
+    }
+
+}
+
     html {
         scroll-behavior: auto;
     }
